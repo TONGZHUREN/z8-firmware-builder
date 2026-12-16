@@ -1,0 +1,26 @@
+NOTICE / 说明
+
+This repository is an unofficial, non-commercial research project. It is not
+affiliated with, endorsed by, or sponsored by Nikon Corporation.
+
+No Nikon firmware image, no decryption key and no signing material is included.
+
+The files under data/ are interoperability patch data:
+  * data/af0447-spans.json  - byte patches applied to the user's own official
+    firmware image (menu/UI/observer deltas);
+  * data/core.bin           - resident observer code built from the Fenestra
+    Z8 C3.11 research tree;
+  * data/core-hooks.json    - hook words for that code;
+  * data/arena_v35.bin      - 7,600-byte arena, including a producer slice
+    derived from Nikon Z9 5.30 firmware for interoperability;
+  * data/patches.json       - byte patches (masks, entry branches, mask
+    migration literals, public version, identity tags).
+
+Some of these files contain short byte sequences or code fragments derived from
+Nikon firmware. Whether redistribution of such fragments is permitted depends on
+your jurisdiction. They are provided solely to let users patch firmware they
+legally own. If you are a rights holder and want a file removed, open an issue.
+
+The user is responsible for obtaining the official firmware legally, for
+complying with local law, and for any consequences of flashing a modified
+firmware (including bricking or data loss).

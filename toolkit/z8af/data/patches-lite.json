@@ -1,0 +1,240 @@
+{
+ "schema": "z8-af0447-v36lite-patches/v1",
+ "stock_sha256": "2b43a31c9de838f84b12416de4348a7004e65be07f853ec56ec2b10f3a8e3853",
+ "patches": [
+  {
+   "name": "entry_S2_dualbox_E",
+   "va": "0x403852c4",
+   "file_offset": "0x2252c4",
+   "width": 4,
+   "old_hex": "1f4d0071",
+   "new_hex": "a382f917",
+   "note": "cmp w8,#0x13 -> b 0x401E5D50 (relocated S2)"
+  },
+  {
+   "name": "entry_S1_producer",
+   "va": "0x40dff688",
+   "file_offset": "0xc9f688",
+   "width": 4,
+   "old_hex": "0a900094",
+   "new_hex": "5e92cf97",
+   "note": "bl 0x40E236B0 -> bl 0x401E4000 (relocated S1)"
+  },
+  {
+   "name": "mask_4042C044",
+   "va": "0x4042c044",
+   "file_offset": "0x2cc044",
+   "width": 4,
+   "old_hex": "0a0f8752",
+   "new_hex": "ca0f8752",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40DB64B4",
+   "va": "0x40db64b4",
+   "file_offset": "0xc564b4",
+   "width": 4,
+   "old_hex": "0d0f8752",
+   "new_hex": "cd0f8752",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40DFC6B8",
+   "va": "0x40dfc6b8",
+   "file_offset": "0xc9c6b8",
+   "width": 4,
+   "old_hex": "0a038652",
+   "new_hex": "ca038652",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40E2CC14",
+   "va": "0x40e2cc14",
+   "file_offset": "0xcccc14",
+   "width": 4,
+   "old_hex": "0a038652",
+   "new_hex": "ca038652",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40E3E698",
+   "va": "0x40e3e698",
+   "file_offset": "0xcde698",
+   "width": 4,
+   "old_hex": "0b0b8652",
+   "new_hex": "4b0b8652",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40F18DE8",
+   "va": "0x40f18de8",
+   "file_offset": "0xdb8de8",
+   "width": 4,
+   "old_hex": "090b8652",
+   "new_hex": "490b8652",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40F2D450",
+   "va": "0x40f2d450",
+   "file_offset": "0xdcd450",
+   "width": 4,
+   "old_hex": "0a0b8752",
+   "new_hex": "ca0b8752",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40F2D7CC",
+   "va": "0x40f2d7cc",
+   "file_offset": "0xdcd7cc",
+   "width": 4,
+   "old_hex": "0b078752",
+   "new_hex": "cb078752",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40F2CC68",
+   "va": "0x40f2cc68",
+   "file_offset": "0xdccc68",
+   "width": 4,
+   "old_hex": "0a0f8752",
+   "new_hex": "ca0f8752",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40F2ED7C",
+   "va": "0x40f2ed7c",
+   "file_offset": "0xdced7c",
+   "width": 4,
+   "old_hex": "0a038652",
+   "new_hex": "ca038652",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "mask_40FDBC7C",
+   "va": "0x40fdbc7c",
+   "file_offset": "0xe7bc7c",
+   "width": 4,
+   "old_hex": "090f8752",
+   "new_hex": "c90f8752",
+   "note": "mode mask imm16"
+  },
+  {
+   "name": "cond_branch_40f2cb70",
+   "va": "0x40f2cb70",
+   "file_offset": "0xdccb70",
+   "width": 4,
+   "old_hex": "08030054",
+   "new_hex": "18000014",
+   "note": "conditional branch -> unconditional"
+  },
+  {
+   "name": "logical_imm_4102fee4",
+   "va": "0x4102fee4",
+   "file_offset": "0xecfee4",
+   "width": 4,
+   "old_hex": "e92b1d32",
+   "new_hex": "e9331f32",
+   "note": "orr immediate widen"
+  },
+  {
+   "name": "naturalize_40e2f7e4",
+   "va": "0x40e2f7e4",
+   "file_offset": "0xccf7e4",
+   "width": 4,
+   "old_hex": "e8030032",
+   "new_hex": "fbffff17",
+   "note": "seed naturalization (branch to helper)"
+  },
+  {
+   "name": "toggle_hook",
+   "va": "0x40f414dc",
+   "file_offset": "0xde14dc",
+   "width": 4,
+   "old_hex": "c1070014",
+   "new_hex": "c18bca17",
+   "note": "bl 0x40F414F0 -> b 0x401E43E0 (refresh+save stub)"
+  },
+  {
+   "name": "mask_literal_A",
+   "va": "0x40f41208",
+   "file_offset": "0xde1208",
+   "width": 8,
+   "old_hex": "001d31110100e0f2",
+   "new_hex": "049dd4030a000000",
+   "note": "AF mask base -> settings gap 0xA03D49D04 (+4 photo, +8 video)"
+  },
+  {
+   "name": "mask_literal_B",
+   "va": "0x40f414f8",
+   "file_offset": "0xde14f8",
+   "width": 8,
+   "old_hex": "0100e0f222ea8052",
+   "new_hex": "049dd4030a000000",
+   "note": "AF mask base -> settings gap 0xA03D49D04 (+4 photo, +8 video)"
+  },
+  {
+   "name": "public_version",
+   "va": "0x410129fc",
+   "file_offset": "0xeb29fc",
+   "width": 12,
+   "old_hex": "08668652c825a67229068052",
+   "new_hex": "08868652c885a672e9068052",
+   "note": "public version string \"04.47\""
+  },
+  {
+   "name": "identity_runtime",
+   "va": "0x4164aa90",
+   "file_offset": "0x14eaa90",
+   "width": 8,
+   "old_hex": "30332e31312e6230",
+   "new_hex": "30342e34372e6c31",
+   "note": "runtime identity tag"
+  },
+  {
+   "name": "identity_trailer",
+   "va": "0x44f64954",
+   "file_offset": "0x4e04954",
+   "width": 8,
+   "old_hex": "30332e31312e6230",
+   "new_hex": "30342e34372e6c31",
+   "note": "EG trailer identity tag"
+  },
+  {
+   "name": "carrier_photo_storage",
+   "va": "0x44013790",
+   "file_offset": "0x3eb3790",
+   "width": 8,
+   "old_hex": "f402d7030a000000",
+   "new_hex": "6c06a6020a000000",
+   "note": "carrier 0x02001D76 storage -> AF mask photo word"
+  },
+  {
+   "name": "carrier_photo_aux",
+   "va": "0x44013798",
+   "file_offset": "0x3eb3798",
+   "width": 4,
+   "old_hex": "c4930344",
+   "new_hex": "6cb6ec44",
+   "note": "carrier aux -> default template"
+  },
+  {
+   "name": "carrier_video_storage",
+   "va": "0x4400B840",
+   "file_offset": "0x3eab840",
+   "width": 8,
+   "old_hex": "c881d4030a000000",
+   "new_hex": "7006a6020a000000",
+   "note": "carrier 0x0200054B storage -> AF mask video word"
+  },
+  {
+   "name": "carrier_video_aux",
+   "va": "0x4400B848",
+   "file_offset": "0x3eab848",
+   "width": 4,
+   "old_hex": "f0e30244",
+   "new_hex": "70b6ec44",
+   "note": "carrier aux -> default template"
+  }
+ ]
+}

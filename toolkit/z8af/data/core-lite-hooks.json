@@ -1,0 +1,239 @@
+{
+ "schema": "z8-af0447-core-lite-hooks/v1",
+ "code_begin": "0x401a0000",
+ "code_bytes": 1552,
+ "code_sha256": "bddb329f746446e61e3641ee7162b5a212a568dddd4689164915db937c4f247a",
+ "hooks": [
+  {
+   "va": "0x40ba0050",
+   "before": "1f180071",
+   "after": "ecffd717",
+   "kind": "function-entry",
+   "symbol": "fx_z8_menu_page"
+  },
+  {
+   "va": "0x4032e130",
+   "before": "098995d2",
+   "after": "c4c7f917",
+   "kind": "function-entry",
+   "symbol": "fx_z8_menu_text"
+  },
+  {
+   "va": "0x40d60ec8",
+   "before": "f963bca9",
+   "after": "81fcd017",
+   "kind": "function-entry",
+   "symbol": "fx_z8_system_dispatch"
+  },
+  {
+   "va": "0x403af53c",
+   "before": "f60f1df8",
+   "after": "e3c2f717",
+   "kind": "function-entry",
+   "symbol": "fx_z8_menu_navigate"
+  },
+  {
+   "va": "0x403fe284",
+   "before": "3364ff97",
+   "after": "9687f697",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_wait_native"
+  },
+  {
+   "va": "0x403fe2dc",
+   "before": "be63ff97",
+   "after": "7d87f697",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_poll_native"
+  },
+  {
+   "va": "0x40401264",
+   "before": "3b58ff97",
+   "after": "9e7bf697",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_wait_native"
+  },
+  {
+   "va": "0x404012b0",
+   "before": "c957ff97",
+   "after": "887bf697",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_poll_native"
+  },
+  {
+   "va": "0x40507274",
+   "before": "3740fb97",
+   "after": "9a63f297",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_wait_native"
+  },
+  {
+   "va": "0x405072b8",
+   "before": "c73ffb97",
+   "after": "8663f297",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_poll_native"
+  },
+  {
+   "va": "0x40616888",
+   "before": "b202f797",
+   "after": "1526ee97",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_wait_native"
+  },
+  {
+   "va": "0x4061694c",
+   "before": "2202f797",
+   "after": "e125ee97",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_poll_native"
+  },
+  {
+   "va": "0x40618b84",
+   "before": "f3f9f697",
+   "after": "561dee97",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_wait_native"
+  },
+  {
+   "va": "0x40618be0",
+   "before": "7df9f697",
+   "after": "3c1dee97",
+   "kind": "ui-main-loop",
+   "symbol": "fx_native_ui_poll_native"
+  },
+  {
+   "va": "0x402ede28",
+   "before": "caddff97",
+   "after": "b0c8fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_enter"
+  },
+  {
+   "va": "0x402ede44",
+   "before": "c8ddff97",
+   "after": "afc8fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_leave"
+  },
+  {
+   "va": "0x402ee174",
+   "before": "f7dcff97",
+   "after": "ddc7fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_enter"
+  },
+  {
+   "va": "0x402ee190",
+   "before": "f5dcff97",
+   "after": "dcc7fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_leave"
+  },
+  {
+   "va": "0x402ee28c",
+   "before": "b1dcff97",
+   "after": "97c7fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_enter"
+  },
+  {
+   "va": "0x402ee2a8",
+   "before": "afdcff97",
+   "after": "96c7fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_leave"
+  },
+  {
+   "va": "0x402ef13c",
+   "before": "05d9ff97",
+   "after": "ebc3fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_enter"
+  },
+  {
+   "va": "0x402ef158",
+   "before": "03d9ff97",
+   "after": "eac3fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_leave"
+  },
+  {
+   "va": "0x402ef284",
+   "before": "b3d8ff97",
+   "after": "99c3fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_enter"
+  },
+  {
+   "va": "0x402ef2a0",
+   "before": "b1d8ff97",
+   "after": "98c3fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_leave"
+  },
+  {
+   "va": "0x402ef3e0",
+   "before": "5cd8ff97",
+   "after": "42c3fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_enter"
+  },
+  {
+   "va": "0x402ef3fc",
+   "before": "5ad8ff97",
+   "after": "41c3fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_leave"
+  },
+  {
+   "va": "0x402ef598",
+   "before": "eed7ff97",
+   "after": "d4c2fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_enter"
+  },
+  {
+   "va": "0x402ef5b4",
+   "before": "ecd7ff97",
+   "after": "d3c2fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_leave"
+  },
+  {
+   "va": "0x402ef7e4",
+   "before": "5bd7ff97",
+   "after": "41c2fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_enter"
+  },
+  {
+   "va": "0x402ef800",
+   "before": "59d7ff97",
+   "after": "40c2fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_leave"
+  },
+  {
+   "va": "0x402ef8a0",
+   "before": "2cd7ff97",
+   "after": "12c2fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_enter"
+  },
+  {
+   "va": "0x402ef8bc",
+   "before": "2ad7ff97",
+   "after": "11c2fa97",
+   "kind": "font-request",
+   "symbol": "fx_z8_font_leave"
+  },
+  {
+   "va": "0x402eeb38",
+   "before": "ba761694",
+   "after": "76c5fa97",
+   "kind": "font-line-probe",
+   "symbol": "fx_z8_font_line_metrics"
+  }
+ ]
+}

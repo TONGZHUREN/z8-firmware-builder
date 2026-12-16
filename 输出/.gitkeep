@@ -1,0 +1,3 @@
+# 输出目录
+
+构建产物（`Z_8_0452.bin`、`manifest.json`、`SHA256SUMS.txt`、`功能摘要.md` 及同级 `.zip`）会写入这里。
